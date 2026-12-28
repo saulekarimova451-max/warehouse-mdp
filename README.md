@@ -1,8 +1,5 @@
-# Assignment 2. MDP and Dynamic Programming for Warehouse Robot Navigation
+#  MDP and Dynamic Programming for Warehouse Robot Navigation
 
-**Course:** GOOP 3210, Reinforcement Learning for Big Data  
-**Student:** Saule Karimova, BDA-2405  
-**Student ID (random seed):** 240597
 
 ## About
 
@@ -10,8 +7,7 @@ A robot has to pick up a package and deliver it to the goal on a slippery grid w
 
 ## Files
 
-- `Assignment_2_RL_Karimova.ipynb` - code, plots and results
-- `Assignment_2_Report_Karimova.pdf` - report
+- `Warehouse.ipynb` - code, plots and results
 - `requirements.txt` - Python libraries
 
 ## My configuration
@@ -34,9 +30,9 @@ Both methods find the same policy. With gamma = 0.9 the robot waits near the sta
 
 ```
 pip install -r requirements.txt
-jupyter notebook Assignment_2_RL_Karimova.ipynb
+jupyter notebook Warehouse.ipynb
 ```
 
 ## Use of AI tools
 
-Claude (Anthropic) was used to help write and check the code and text.
+Claude (Anthropic) was used to help check the code and text.
